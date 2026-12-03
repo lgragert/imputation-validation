@@ -1,6 +1,7 @@
 """Preprocessing functions to convert raw imputation data to analysis format."""
 
 import pandas as pd
+pd.options.future.infer_string = False
 from collections import defaultdict
 import gzip
 import os
